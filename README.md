@@ -47,16 +47,16 @@ With expertise in data modeling, machine learning, cloud computing, and business
 ### 📜 Professional Certifications
 
 #### **DataCamp**
-* [Supervised Learning with scikit-learn](https://www.datacamp.com/completed/statement-of-accomplishment/course/54236c8d6783f826dd2a397f07f718dc87e901bb)
-* [Unsupervised Learning in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/40f734c4cbf6f05c6d50dddc90a6dc456fe30e50)
-* [Introduction to Natural Language Processing in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/c007fa7cb8599eae6066e1e93d04cb2504a0f3eb)
-* [Hypothesis Testing in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/b40da0f06e99692b27054400271a1e6aa0bd4d1f)
-* [Data Structures and Algorithms in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/7db8148a3ba3a5f5ea4583619bcf0afaf3c00449)
 * [A/B Testing in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/ebcf01cb9222e1fa259b1110a68d6d6329d9fbf4)
+* [Hypothesis Testing in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/b40da0f06e99692b27054400271a1e6aa0bd4d1f)
+* [Unsupervised Learning in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/40f734c4cbf6f05c6d50dddc90a6dc456fe30e50)
+* [Data Structures and Algorithms in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/7db8148a3ba3a5f5ea4583619bcf0afaf3c00449)
+* [Supervised Learning with scikit-learn](https://www.datacamp.com/completed/statement-of-accomplishment/course/54236c8d6783f826dd2a397f07f718dc87e901bb)
+* [Introduction to Natural Language Processing in Python](https://www.datacamp.com/completed/statement-of-accomplishment/course/c007fa7cb8599eae6066e1e93d04cb2504a0f3eb)
 
 #### **LangChain**
-* [Foundation: Introduction to LangChain - Python](https://academy.langchain.com/certificates/kcrgre0pfi)
 * [Quickstart: LangGraph Essentials - Python](https://academy.langchain.com/certificates/uy1pie6jh6)
+* [Foundation: Introduction to LangChain - Python](https://academy.langchain.com/certificates/kcrgre0pfi)
 
 #### **Databricks**
 * [Academy Accreditation - AI Agent Fundamentals](https://credentials.databricks.com/57d47828-56af-41f9-91b5-82392a22893a#acc.EvKMphcl)
