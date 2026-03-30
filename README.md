@@ -2,7 +2,9 @@
 
 ### **Data Scientist | AI/ML Engineer | Data Analyst | Software Engineer**
 
-I am a technical specialist with a Master’s in Statistical Data Science, dedicated to building high-scale, production-ready AI systems and data-driven architectures. My expertise spans the entire development lifecycle—from architecting multi-agent LLM systems and distributed data pipelines to delivering executive-level business intelligence.
+I am passionate about leveraging data science and machine learning to drive business impact. I completed my MS in Statistical Data Science at San Francisco State University, with hands-on experience across AI, Data Engineering and Analytics, and Business Intelligence.
+
+With expertise in data modeling, machine learning, cloud computing, and business intelligence, I have worked on optimizing fraud detection systems, high-throughput ETL pipelines, and real-time analytics solutions. Through professional experience in data science and analytics, I have built scalable data-driven solutions that enhance executive decision-making and operational efficiency.
 
 ---
 
