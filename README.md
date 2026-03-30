@@ -62,4 +62,6 @@ I am a technical specialist with a Master’s in Statistical Data Science, dedic
 ---
 
 ### 🤝 Let's Connect
-* **
+* **Email:** mhkotecha@gmail.com
+* **LinkedIn:** [linkedin.com/in/mihirkotecha](https://linkedin.com/in/mihirkotecha)
+* **GitHub:** [github.com/mhkotecha](https://github.com/mhkotecha)
