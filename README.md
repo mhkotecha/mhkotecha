@@ -1,6 +1,6 @@
 # Hi, I'm Mihir Kotecha 👋
 
-### **AI Engineer | Machine Learning Engineer | Data Scientist | Data Analyst | BI Analyst | SDE**
+### **Data Scientist | AI Engineer | Machine Learning Engineer | Data Analyst | BI Analyst | Software Engineer**
 
 I am a technical specialist with a Master’s in Statistical Data Science, dedicated to building high-scale, production-ready AI systems and data-driven architectures. My expertise spans the entire development lifecycle—from architecting multi-agent LLM systems and distributed data pipelines to delivering executive-level business intelligence.
 
